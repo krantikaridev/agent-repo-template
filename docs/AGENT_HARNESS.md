@@ -48,6 +48,7 @@ These skills stay in [krantikaridev/agent-skills](https://github.com/krantikarid
 | verify-open-source | `skills/verify-open-source/SKILL.md` |
 | maintainer-review | `skills/maintainer-review/SKILL.md` |
 | agent-signin | `skills/agent-signin/SKILL.md` |
+| mac | `skills/mac/SKILL.md` |
 | mac-profile-agent-chat | `skills/mac-profile-agent-chat/SKILL.md` |
 | mac-profile-agent-bridge | `skills/mac-profile-agent-bridge/SKILL.md` |
 | stay-in-free-tier-storage-manager | `skills/stay-in-free-tier-storage-manager/SKILL.md` |
@@ -83,7 +84,7 @@ bash scripts/protect-main.sh --apply --repo <owner/name>
 
 ## Checks
 
-The required status check is `ci`, from `.github/workflows/ci.yml`. It runs shellcheck on every script under `scripts/`, `scripts/generate-codemap.sh` with `--check`, and `scripts/check-client-terms.sh`.
+The required status check is `ci`, from `.github/workflows/ci.yml`. It runs shellcheck on every script under `scripts/`, `scripts/generate-codemap.sh` with `--check`, `scripts/check-client-terms.sh`, and `scripts/checks/no-large-files.sh`.
 
 `scripts/checks/check.sh` is the fast local check. It uses `.venv/bin` ahead of the system path. `scripts/checks/pre-tool.sh` is the pre-tool hook.
 
