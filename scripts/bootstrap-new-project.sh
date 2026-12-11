@@ -124,7 +124,7 @@ if [[ "$CHECK" -eq 0 && "$phone" != "yes" ]]; then
   exit 0
 fi
 
-note "step 3: Chrome is the Mac-wide install from step 1. Testing uses the shared chrome-testing skill. This script does not install Chrome again."
+note "step 3: Chrome is the Mac-wide install from step 1. This script does not install Chrome again."
 
 note "step 4: Drive folder. Create the folder by hand. The placeholder ID lives in docs/DRIVE.md."
 if [[ "$CHECK" -eq 0 && ! -f docs/DRIVE.md ]]; then
@@ -152,8 +152,7 @@ else
   note "created repo ${owner}/${repo_name}"
 fi
 
-note "step 6: ingestion hooks for email, WhatsApp and Drive"
-note "template: config/whatsapp-drop/routes.conf"
+note "step 6: ingestion from the Drive folder in docs/DRIVE.md"
 drop_args=()
 if [[ "$CHECK" -eq 1 ]]; then
   drop_args=(--check)
@@ -167,8 +166,6 @@ else
     note "keep ${ledger}"
   fi
 fi
-bash scripts/drops/gmail-drop.sh ${drop_args[@]+"${drop_args[@]}"}
-bash scripts/drops/whatsapp-drop.sh ${drop_args[@]+"${drop_args[@]}"}
 bash scripts/drops/drive-drop.sh ${drop_args[@]+"${drop_args[@]}"}
 
 note "step 7: after the first drop, run the prompt in docs/prompts/after-first-ingestion.md. It drafts VISION.md, docs/ROADMAP.md and the first milestones for the maintainer to approve."
