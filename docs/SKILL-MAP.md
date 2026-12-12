@@ -7,9 +7,6 @@ Shared skills stay in the agent-skills repository. Paths are listed in `docs/AGE
 | agent-ready-repo | From the shared repository | No | The template already came from it |
 | epic | From the shared repository | No | Nothing in it is project-specific |
 | two-reader-writing | From the shared repository | No | Nothing in it is project-specific |
-| estimation | From the shared repository | No | The draft scale is shared. A project's adjusted bands stay on its issues |
 | ux-review | From the shared repository | No | Nothing in it is project-specific |
-| maintainer-review | From the shared repository until the checklist has items | Copy when items exist | The items belong to this project |
-| mac | From the shared repository | No | `sudo -n` for a command covered by sudoers. If it fails, the sudoers rule is not installed yet |
-| chrome-testing | From the shared repository | No | One skill for every profile. This template does not carry a copy |
+| review checklist | `docs/MAINTAINER-REVIEW.md` | Yes | The items belong to this project. agent-skills has no shared version yet |
 | Every other shared skill | From the shared repository when the task matches | No | Copy one only when it needs project-specific items, and add the row here with the reason |
