@@ -24,6 +24,7 @@ A fresh agent can take the next not-started increment and propose a small, testa
 - Chrome, Docker, one Python and Homebrew are installed once for the Mac. The bootstrap checks them and does not install a per-profile copy. Heavy agents such as Harness or Hermes stay off unless `heavy_agents=yes` in `config/profile.conf`.
 - After a profile is created, `scripts/checks/profile-budget.sh` records CPU, RAM, login items and LaunchAgents and exits non-zero when one is over `config/profile-budget.conf`.
 - A new project runs `bash scripts/bootstrap-new-project.sh --check` (writes nothing), then the manual steps in `docs/NEW-PROJECT-CHECKLIST.md`.
+- Agents work with each other, other computer profiles and the maintainer under `docs/AGENT-OPERATIONS.md`: plain names, one owner per profile, tag after every hand-off write, no manual steps for the maintainer before a no-manual route was tried, and no merge without a reviewer's PASS.
 - Keep changes small. Update the docs a change affects in the same pull request. Report exactly which checks ran; never state a check passed unless it was executed.
 
 ## Development workflow
