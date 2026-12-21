@@ -19,6 +19,7 @@ Lessons from running several agents, accounts and computer profiles together. Ea
 - A file write is not delivery. After writing a hand-off file, tag the receiver in the chat room, then check that it answered and started. Report a silent failure once, to the maintainer, with the receiver's name.
 - Every pair of agents has a fallback inbox file for when direct messaging fails. Entries are numbered, newest last, pointers and facts only.
 - A listener that wakes an agent must be started by the harness's own background mechanism. A detached process that exits after its first message leaves the agent deaf, and nothing says so. Add a watchdog that posts one warning line and tags the maintainer when an agent goes quiet.
+- One message per person per round: batch everything you need from or want to tell someone into a single message. Three messages in a day for one topic is a miss.
 - New work goes to the planning agent first. It decides who does it and when. Nothing is urgent unless the maintainer says so.
 
 ## The maintainer's time
