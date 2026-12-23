@@ -27,3 +27,4 @@ jobs:
       - run: bash scripts/checks/no-large-files.sh
       - run: bash scripts/checks/mac-shared-software.sh
       - run: bash scripts/checks/profile-budget.sh
+      - run: python3 -m unittest discover -s tests -v
